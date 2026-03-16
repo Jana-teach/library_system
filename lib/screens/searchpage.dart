@@ -4,7 +4,6 @@ import 'package:library_system/widgets/bookwidget.dart';
 import 'package:provider/provider.dart';
 
 class searchpage extends StatelessWidget {
-  TextEditingController controller = TextEditingController();
   searchpage({super.key});
 /////kjshdkhsafajO
   @override
